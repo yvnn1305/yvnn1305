@@ -39,14 +39,33 @@ Right now I'm building solid **fundamentals in C and Python**, with a clear long
 
 ---
 
-### 🗺️ Where I'm heading
+### 💡 Skills
 
-```text
-Now        →  42 common core (C) + Python fundamentals
-Next       →  AWS Certified AI Practitioner
-Then       →  A real backend project (API + storage), deployed
-Long-term  →  Cloud / AWS software engineering
-```
+**C** — my main language at 42, where I'm building real fundamentals
+
+`Pointers` · `Memory management (malloc / free)` · `Structs & data structures` · `File I/O` · `Modular code` · `Algorithms`
+
+<sub>Practiced through the 42 core: libft, ft_printf, get_next_line, push_swap.</sub>
+
+**Python** — where I am now, moving from the basics toward autonomy
+
+`Syntax & control flow` · `Functions` · `Small scripts & exercises` · `First steps with data`
+
+<sub>Building my foundations, step by step.</sub>
+
+---
+
+### 🎯 My goals
+
+**In code**
+- Master C fundamentals — pointers and memory, solidly
+- Become fully autonomous in Python
+- Build and deploy a real backend project (API + storage)
+
+**Professionally**
+- Earn my AWS certifications (AI Practitioner → ML Engineer Associate)
+- Grow into a cloud / AWS software engineer
+- Bridge my operations background with real engineering
 
 ---
 
