@@ -88,8 +88,7 @@ Right now I'm building solid **fundamentals in C and Python**, with a clear long
 
 <div align="center">
 
-<!-- Remplace le # par ton vrai lien LinkedIn quand tu veux -->
-<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/yann-kombo-larra-bb3a7023b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 </div>
 
